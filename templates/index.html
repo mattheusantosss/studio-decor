@@ -1,0 +1,271 @@
+{% extends "base.html" %}
+{% block title %}Studio Decor | Arquitetura, Reforma e Móveis Sob Medida{% endblock %}
+{% block content %}
+<header class="sd-header">
+  <div class="container inner">
+    <a href="/"><img src="{{ url_for('static', filename='images/logo.png') }}" alt="Studio Decor | Arquitetura" /></a>
+    <nav class="sd-nav">
+      <a href="#venda-programada">Venda Programada</a>
+      <a href="#portfolio">Portfólio</a>
+      <a href="#metodo">Método</a>
+      <a href="#showroom">Showroom</a>
+      <a href="#contato">Contato</a>
+    </nav>
+    <a class="sd-cta-whatsapp" href="https://wa.me/5511991464789" target="_blank" rel="noopener noreferrer">
+      <svg class="sd-icon" viewBox="0 0 24 24" width="20" height="20"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+      Falar com Arquiteto
+    </a>
+  </div>
+</header>
+
+<section class="sd-hero">
+  <div class="sd-hero-bg"></div>
+  <div class="container">
+    <div class="sd-hero-grid">
+      <div>
+        <h1>Sua reforma completa e móveis de alto padrão, do projeto até a entrega das chaves, em até 90 dias.</h1>
+        <p class="sd-hero-sub">Centralize Arquitetura, Obra Civil e Marcenaria Premium em um único escritório. A segurança de receber seu imóvel pronto, limpo e decorado, com a tecnologia Léo Sob Medida.</p>
+        <a class="sd-hero-cta" href="#contato"><strong>AGENDAR REUNIÃO NO SHOWROOM</strong></a>
+        <p class="sd-hero-note">Atendimento exclusivo na Av. Rebouças ou Online</p>
+      </div>
+      <div class="sd-hero-video">
+        <img src="{{ url_for('static', filename='images/hero-video.png') }}" alt="Apartamento em reforma" />
+      </div>
+    </div>
+  </div>
+  <div class="sd-scroll-indicator" aria-hidden="true"></div>
+</section>
+
+<section id="venda-programada" class="sd-section sd-venda">
+  <div class="container">
+    <h2 class="sd-section-title">Venda Programada</h2>
+    <p class="sd-section-subtitle">Planejamento financeiro flexível</p>
+    <p class="sd-section-desc">O pagamento é totalmente adaptável à sua realidade financeira.</p>
+    <div class="sd-venda-card">
+      <h3 style="font-size:1.25rem; font-weight:600; color:var(--studio-dark); margin-bottom:1.5rem;">Você pode estruturar o fluxo com:</h3>
+      <div class="sd-venda-list">
+        <div class="sd-venda-item"><span class="sd-venda-icon"><svg class="sd-icon" viewBox="0 0 24 24" width="24" height="24"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg></span><p>Parcelas intermediárias</p></div>
+        <div class="sd-venda-item"><span class="sd-venda-icon"><svg class="sd-icon" viewBox="0 0 24 24" width="24" height="24"><rect x="1" y="4" width="22" height="16" rx="2" ry="2"/><line x1="1" y1="10" x2="23" y2="10"/></svg></span><p>Valores reduzidos (ex: R$ 200 ou R$ 300 em determinados meses)</p></div>
+        <div class="sd-venda-item"><span class="sd-venda-icon"><svg class="sd-icon" viewBox="0 0 24 24" width="24" height="24"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg></span><p>Parcelas maiores distribuídas ao longo do ciclo</p></div>
+        <div class="sd-venda-item"><span class="sd-venda-icon"><svg class="sd-icon" viewBox="0 0 24 24" width="24" height="24"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg></span><p>Entrada inicial maior para reduzir o valor mensal</p></div>
+        <div class="sd-venda-item"><span class="sd-venda-icon"><svg class="sd-icon" viewBox="0 0 24 24" width="24" height="24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></span><p>Pagamento protegido em uma subconta de custódia (escrow), você acompanha exatamente para onde cada valor é direcionado.</p></div>
+      </div>
+      <div class="sd-venda-border">
+        <p style="font-size:1.25rem; font-weight:600; color:var(--studio-terracotta); margin-bottom:.5rem;">Ajustes durante o desenvolvimento do projeto</p>
+        <p style="color:var(--studio-dark);">Não é um parcelamento rígido.<br/><strong>É um planejamento financeiro personalizado.</strong></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sd-section sd-problem">
+  <div class="container">
+    <h2 class="sd-section-title">O sonho do apartamento novo não precisa virar um pesadelo de obra.</h2>
+    <p class="sd-section-desc">Você já ouviu histórias de reformas que nunca acabam, orçamentos que estouram e o "jogo de empurra" entre o arquiteto, o pedreiro e a loja de móveis.</p>
+    <p style="font-size:1.5rem; font-weight:600; text-align:center; color:var(--studio-dark); margin-bottom:2rem;">No Studio Decor, nós eliminamos esse risco.</p>
+    <div class="sd-problem-cards">
+      <div class="sd-problem-card"><span class="icon"><svg viewBox="0 0 24 24" width="48" height="48" stroke="currentColor" stroke-width="2" fill="none"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></span><p>Sem atrasos intermináveis.</p></div>
+      <div class="sd-problem-card"><span class="icon"><svg viewBox="0 0 24 24" width="48" height="48" stroke="currentColor" stroke-width="2" fill="none"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></span><p>Sem surpresas financeiras no meio da obra.</p></div>
+      <div class="sd-problem-card"><span class="icon"><svg viewBox="0 0 24 24" width="48" height="48" stroke="currentColor" stroke-width="2" fill="none"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></span><p>Sem dor de cabeça gerenciando múltiplos fornecedores.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="metodo" class="sd-section sd-solution">
+  <div class="container">
+    <h2 class="sd-section-title">O Conceito Turnkey: Uma única assinatura, uma solução completa.</h2>
+    <div class="sd-solution-grid">
+      <div class="sd-solution-card">
+        <span class="icon"><svg viewBox="0 0 24 24" width="40" height="40" stroke="currentColor" stroke-width="2" fill="none"><path d="M12 19l7-7 3 3-7 7-3-3z"/><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/><path d="M2 2l7.586 7.586"/></svg></span>
+        <h3>Arquitetura & Design 3D</h3>
+        <p>Projetos contemporâneos, funcionais e sofisticados, desenhados para o seu estilo de vida e aprovados antes de qualquer martelada.</p>
+      </div>
+      <div class="sd-solution-card">
+        <span class="icon"><svg viewBox="0 0 24 24" width="40" height="40" stroke="currentColor" stroke-width="2" fill="none"><path d="M15 14l-.75-.75"/><path d="M15 10l-.75.75"/><path d="M15 14l.75-.75"/><path d="M15 10l.75.75"/><path d="M14 12h1.5"/><path d="M4 20l2-6 2 2 2-4 2 2 2-2 2 2 2-6"/><path d="M4 20h16"/><path d="M4 20v-2a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v2"/></svg></span>
+        <h3>Execução de Obra (Reforma)</h3>
+        <p>Equipe própria de demolição, alvenaria, elétrica e acabamentos. Cronograma seguido à risca com responsabilidade técnica.</p>
+      </div>
+      <div class="sd-solution-card">
+        <span class="icon"><svg viewBox="0 0 24 24" width="40" height="40" stroke="currentColor" stroke-width="2" fill="none"><line x1="16.5" y1="9.4" x2="7.5" y2="4.21"/><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg></span>
+        <h3>Móveis Sob Medida (High-End)</h3>
+        <p>Produzidos com tecnologia industrial Léo Madeiras. Acabamento milimétrico, ferragens importadas e durabilidade garantida.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sd-section sd-authority">
+  <div class="container">
+    <h2 class="sd-section-title">Por que confiar seu imóvel ao Studio Decor?</h2>
+    <div class="sd-authority-grid">
+      <div class="sd-authority-card"><span class="icon"><svg viewBox="0 0 24 24" width="40" height="40" stroke="currentColor" stroke-width="2" fill="none"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89L17 22l-5-3-5 3 1.523-9.11"/></svg></span><h3>9 Anos de Mercado</h3><p>Experiência comprovada em São Paulo.</p></div>
+      <div class="sd-authority-card"><span class="icon"><svg viewBox="0 0 24 24" width="40" height="40" stroke="currentColor" stroke-width="2" fill="none"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg></span><h3>Showroom na Av. Rebouças</h3><p>Uma estrutura física real onde você pode tocar nos acabamentos e ver a qualidade.</p></div>
+      <div class="sd-authority-card"><span class="icon"><svg viewBox="0 0 24 24" width="40" height="40" stroke="currentColor" stroke-width="2" fill="none"><path d="M2 20h20"/><path d="M5 20V8l7-5 7 5v12"/><path d="M5 8h14"/></svg></span><h3>Tecnologia Léo Sob Medida</h3><p>A robustez de uma grande indústria com a personalização de um ateliê de arquitetura.</p></div>
+      <div class="sd-authority-card"><span class="icon"><svg viewBox="0 0 24 24" width="40" height="40" stroke="currentColor" stroke-width="2" fill="none"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></span><h3>Acabamento Classe A</h3><p>Especialistas em Laca, Lâminas Naturais, Vidro e Iluminação Integrada.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="portfolio" class="sd-section sd-portfolio">
+  <div class="container">
+    <h2 class="sd-section-title">Obras Entregues</h2>
+    <div class="sd-carousel-wrap">
+      <button type="button" class="sd-carousel-prev" aria-label="Anterior"><svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2" fill="none"><polyline points="15 18 9 12 15 6"/></svg></button>
+      <button type="button" class="sd-carousel-next" aria-label="Próximo"><svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2" fill="none"><polyline points="9 18 15 12 9 6"/></svg></button>
+      <div class="sd-carousel" id="portfolioCarousel">
+        <div class="sd-carousel-item"><div class="sd-carousel-card"><div class="thumb"><span>imagem do projeto realizado</span></div><div class="body"><h3>Jardins</h3><p>Tempo de Obra: <strong>90 dias</strong></p></div></div></div>
+        <div class="sd-carousel-item"><div class="sd-carousel-card"><div class="thumb"><span>imagem do projeto realizado</span></div><div class="body"><h3>Moema</h3><p>Tempo de Obra: <strong>85 dias</strong></p></div></div></div>
+        <div class="sd-carousel-item"><div class="sd-carousel-card"><div class="thumb"><span>imagem do projeto realizado</span></div><div class="body"><h3>Pinheiros</h3><p>Tempo de Obra: <strong>75 dias</strong></p></div></div></div>
+        <div class="sd-carousel-item"><div class="sd-carousel-card"><div class="thumb"><span>imagem do projeto realizado</span></div><div class="body"><h3>Vila Nova Conceição</h3><p>Tempo de Obra: <strong>90 dias</strong></p></div></div></div>
+      </div>
+    </div>
+    <p style="text-align:center;"><a class="sd-portfolio-cta" href="https://www.instagram.com/studiodecor" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2" fill="none"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg> Ver mais no Instagram</a></p>
+  </div>
+</section>
+
+<section id="simulador" class="sd-section sd-simulador">
+  <div class="container">
+    <h2 class="sd-section-title">Simulador de Venda Futura</h2>
+    <p class="sd-section-desc">Descubra como investir nos seus móveis sob medida de forma planejada</p>
+    <div class="sd-simulador-box">
+      <div class="sd-simulador-steps" id="simuladorSteps">
+        <span class="sd-simulador-dot active" data-step="1"></span>
+        <span class="sd-simulador-dot" data-step="2"></span>
+        <span class="sd-simulador-dot" data-step="3"></span>
+        <span class="sd-simulador-dot" data-step="4"></span>
+        <span class="sd-simulador-dot" data-step="5"></span>
+      </div>
+      <div id="simuladorStep1" class="sd-simulador-step active">
+        <h3>Quanto deseja investir?</h3>
+        <div class="sd-simulador-value" id="simuladorValor">R$ 25.000</div>
+        <div class="sd-slider-wrap"><input type="range" class="sd-slider" id="simuladorRange" min="15000" max="120000" step="1000" value="25000" /></div>
+        <div class="sd-simulador-range"><span>R$ 15.000</span><span>R$ 120.000</span></div>
+        <button type="button" class="sd-btn sd-btn-primary sd-btn-full" id="simuladorNext1">CONTINUAR <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg></button>
+      </div>
+      <div id="simuladorStep2" class="sd-simulador-step">
+        <h3>Em quanto tempo deseja receber os móveis?</h3>
+        <div class="sd-simulador-options" id="simuladorPrazoOptions"></div>
+        <div class="sd-simulador-buttons"><button type="button" class="sd-btn sd-btn-secondary" id="simuladorBack2">VOLTAR</button><button type="button" class="sd-btn sd-btn-primary" id="simuladorNext2">CONTINUAR</button></div>
+      </div>
+      <div id="simuladorStep3" class="sd-simulador-step">
+        <h3>Tipo de projeto</h3>
+        <div class="sd-simulador-options" id="simuladorTipoOptions"></div>
+        <div class="sd-simulador-buttons"><button type="button" class="sd-btn sd-btn-secondary" id="simuladorBack3">VOLTAR</button><button type="button" class="sd-btn sd-btn-primary" id="simuladorNext3">VER RESULTADO</button></div>
+      </div>
+      <div id="simuladorStep4" class="sd-simulador-step">
+        <h3>Resultado da Simulação</h3>
+        <div class="sd-simulador-result" id="simuladorResult"></div>
+        <div class="sd-simulador-buttons"><button type="button" class="sd-btn sd-btn-secondary" id="simuladorBack4">VOLTAR</button><button type="button" class="sd-btn sd-btn-primary" id="simuladorNext4">CONTINUAR</button></div>
+      </div>
+      <div id="simuladorStep5" class="sd-simulador-step">
+        <h3>Segurança Financeira</h3>
+        <div class="sd-simulador-result">
+          <div class="box" style="display:flex; align-items:flex-start; gap:1rem;"><span class="sd-venda-icon" style="background:#fff;"><svg class="sd-icon" viewBox="0 0 24 24" width="24" height="24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></span><div><p style="font-weight:600; margin-bottom:.25rem;">Seu dinheiro fica protegido em conta vinculada</p><p style="font-size:.875rem; opacity:.8;">Máxima segurança durante todo o processo</p></div></div>
+          <div class="box" style="display:flex; align-items:flex-start; gap:1rem;"><span class="sd-venda-icon" style="background:#fff;"><svg class="sd-icon" viewBox="0 0 24 24" width="24" height="24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></span><div><p style="font-weight:600; margin-bottom:.25rem;">Liberação por etapas do projeto</p><p style="font-size:.875rem; opacity:.8;">Pagamento conforme o andamento da obra</p></div></div>
+          <div class="box" style="display:flex; align-items:flex-start; gap:1rem;"><span class="sd-venda-icon" style="background:#fff;"><svg class="sd-icon" viewBox="0 0 24 24" width="24" height="24"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg></span><div><p style="font-weight:600; margin-bottom:.25rem;">Acompanhamento em tempo real</p><p style="font-size:.875rem; opacity:.8;">Total transparência do início ao fim</p></div></div>
+        </div>
+        <div style="margin-top:1rem;"><a href="#contato" class="sd-btn sd-btn-terracotta sd-btn-full">QUERO RECEBER PROPOSTA PERSONALIZADA</a><button type="button" class="sd-btn sd-btn-secondary sd-btn-full" id="simuladorReset">Fazer nova simulação</button></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sd-section sd-qual">
+  <div class="container">
+    <h2 class="sd-section-title">O Studio Decor é para você?</h2>
+    <div class="sd-qual-grid">
+      <div class="sd-qual-card yes">
+        <h3>SIM, É PARA VOCÊ SE:</h3>
+        <div class="sd-qual-item"><span class="icon"><svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2" fill="none"><polyline points="20 6 9 17 4 12"/></svg></span><p>Acabou de pegar as chaves (ou vai pegar) e precisa de tudo pronto para mudar.</p></div>
+        <div class="sd-qual-item"><span class="icon"><svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2" fill="none"><polyline points="20 6 9 17 4 12"/></svg></span><p>Valoriza design, exclusividade e materiais de primeira linha.</p></div>
+        <div class="sd-qual-item"><span class="icon"><svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2" fill="none"><polyline points="20 6 9 17 4 12"/></svg></span><p>Busca uma empresa que resolva tudo (Reforma + Móveis).</p></div>
+      </div>
+      <div class="sd-qual-card no">
+        <h3>NÃO É PARA VOCÊ SE:</h3>
+        <div class="sd-qual-item"><span class="icon"><svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2" fill="none"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></span><p>Busca apenas pequenos reparos ou marcenaria isolada de baixo custo.</p></div>
+        <div class="sd-qual-item"><span class="icon"><svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2" fill="none"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></span><p>Procura o menor preço em detrimento da qualidade e durabilidade.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contato" class="sd-section sd-contact">
+  <div class="container">
+    <div class="sd-contact-grid">
+      <div class="sd-contact-photo">(foto do fabio aqui)</div>
+      <div class="sd-contact-form">
+        <h2>Agende sua Consultoria Inicial</h2>
+        <p class="lead">Preencha abaixo para receber o contato de um de nossos arquitetos.</p>
+        <form id="contactForm" class="sd-contact-form-fields">
+          <div class="field"><label for="nome">Nome Completo</label><input type="text" id="nome" name="nome" required /></div>
+          <div class="field"><label for="whatsapp">WhatsApp</label><input type="tel" id="whatsapp" name="whatsapp" placeholder="(11) 99999-9999" required /></div>
+          <div class="field"><label for="bairro">Bairro do Imóvel</label><input type="text" id="bairro" name="bairro" required /></div>
+          <div class="field">
+            <label>Qual é o estágio do imóvel?</label>
+            <div class="radio-group">
+              <label><input type="radio" name="estagio" value="Planta/Construção" required /> Planta/Construção</label>
+              <label><input type="radio" name="estagio" value="Chaves na Mão (Novo)" /> Chaves na Mão (Novo)</label>
+              <label><input type="radio" name="estagio" value="Imóvel Antigo (Reforma Total)" /> Imóvel Antigo (Reforma Total)</label>
+            </div>
+          </div>
+          <div class="field">
+            <label>Qual é o seu objetivo principal?</label>
+            <div class="radio-group">
+              <label><input type="radio" name="objetivo" value="Projeto Completo (Obra + Móveis)" required /> Projeto Completo (Obra + Móveis)</label>
+              <label><input type="radio" name="objetivo" value="Apenas Móveis Planejados" /> Apenas Móveis Planejados</label>
+              <label><input type="radio" name="objetivo" value="Investimento/Valorização" /> Investimento/Valorização</label>
+            </div>
+          </div>
+          <button type="submit">SOLICITAR ORÇAMENTO</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="showroom" class="sd-section sd-showroom">
+  <div class="container">
+    <p class="sd-showroom-tag">O ENDEREÇO DO SEU NOVO PROJETO</p>
+    <h2 class="sd-section-title">Vivencie a qualidade do seu futuro lar no nosso Showroom Boutique.</h2>
+    <p class="sd-section-desc">Não feche o projeto da sua vida apenas olhando papéis ou telas de computador. Convidamos você a sentir a diferença do Studio Decor pessoalmente no coração do design em São Paulo.</p>
+    <div class="sd-showroom-cards">
+      <div class="sd-showroom-card"><span class="icon"><svg viewBox="0 0 24 24" width="40" height="40" stroke="currentColor" stroke-width="2" fill="none"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></span><h3>Toque nos Materiais</h3><p>Sinta a textura das lâminas naturais, o brilho da laca e a robustez das pedras.</p></div>
+      <div class="sd-showroom-card"><span class="icon"><svg viewBox="0 0 24 24" width="40" height="40" stroke="currentColor" stroke-width="2" fill="none"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg></span><h3>Teste a Tecnologia</h3><p>Abra e feche gavetas, teste as ferragens com amortecimento e veja a automação de luzes funcionando.</p></div>
+      <div class="sd-showroom-card"><span class="icon"><svg viewBox="0 0 24 24" width="40" height="40" stroke="currentColor" stroke-width="2" fill="none"><path d="M18 8h1a4 4 0 0 1 0 8h-1"/><path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"/><line x1="6" y1="1" x2="6" y2="4"/><line x1="10" y1="1" x2="10" y2="4"/><line x1="14" y1="1" x2="14" y2="4"/></svg></span><h3>Atendimento Consultivo</h3><p>Nada de vendedores agressivos. Você será recebido por arquitetos prontos para entender sua planta tomando um café expresso.</p></div>
+    </div>
+    <div class="sd-showroom-cta">
+      <span class="icon"><svg viewBox="0 0 24 24" width="48" height="48" stroke="currentColor" stroke-width="2" fill="none"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg></span>
+      <h3>📍 Av. Rebouças, 2325 - Jardim Paulistano, SP</h3>
+      <p class="sub">Estacionamento exclusivo / Manobrista</p>
+      <div class="sd-showroom-cta-buttons">
+        <a href="#contato" class="primary">AGENDAR VISITA NO SHOWROOM</a>
+        <a href="https://www.google.com/maps/search/?api=1&query=Av.+Rebouças+2325+Jardim+Paulistano+SP" target="_blank" rel="noopener noreferrer" class="secondary"><svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2" fill="none"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg> VER NO MAPA</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="sd-footer">
+  <div class="container">
+    <div class="sd-footer-grid">
+      <div><img src="{{ url_for('static', filename='images/logo-footer.png') }}" alt="Studio Decor | Arquitetura" /><p>Arquitetura, Reforma e Móveis Sob Medida de Alto Padrão. Do projeto até a entrega das chaves.</p></div>
+      <div>
+        <h4>Contato</h4>
+        <p><a href="tel:+5511991464789"><svg class="sd-icon" viewBox="0 0 24 24" width="18" height="18" style="vertical-align:middle; margin-right:.5rem;"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>(11) 99146-4789</a></p>
+        <p><a href="mailto:taylaarq@gmail.com"><svg class="sd-icon" viewBox="0 0 24 24" width="18" height="18" style="vertical-align:middle; margin-right:.5rem;"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>taylaarq@gmail.com</a></p>
+      </div>
+      <div>
+        <h4>Showroom</h4>
+        <p><svg class="sd-icon" viewBox="0 0 24 24" width="18" height="18" style="vertical-align:middle; margin-right:.5rem; flex-shrink:0;"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg>Av. Rebouças, 2325<br/>Jardim Paulistano<br/>São Paulo - SP</p>
+      </div>
+    </div>
+    <div class="sd-footer-bottom">
+      <div class="sd-footer-links"><a href="#">Política de Privacidade</a><a href="#">Termos de Uso</a></div>
+      <div class="sd-footer-social"><a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2" fill="none"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a><a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2" fill="none"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a><a href="#" aria-label="LinkedIn"><svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2" fill="none"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a></div>
+      <p class="sd-footer-copy">© 2026 Studio Decor Arquitetura. Todos os direitos reservados.</p>
+    </div>
+  </div>
+</footer>
+
+<script src="{{ url_for('static', filename='js/studio-decor.js') }}"></script>
+{% endblock %}
