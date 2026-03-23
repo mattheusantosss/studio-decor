@@ -29,7 +29,7 @@
         <p class="sd-hero-note">Atendimento exclusivo na Av. Rebouças ou Online</p>
       </div>
       <div class="sd-hero-video">
-        <img src="{{ url_for('static', filename='images/hero-video.png') }}" alt="Apartamento em reforma" />
+        <img src="{{ url_for('static', filename='images/foto-1.jpg') }}" alt="Apartamento em reforma" />
       </div>
     </div>
   </div>
@@ -113,10 +113,10 @@
       <button type="button" class="sd-carousel-prev" aria-label="Anterior"><svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2" fill="none"><polyline points="15 18 9 12 15 6"/></svg></button>
       <button type="button" class="sd-carousel-next" aria-label="Próximo"><svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2" fill="none"><polyline points="9 18 15 12 9 6"/></svg></button>
       <div class="sd-carousel" id="portfolioCarousel">
-        <div class="sd-carousel-item"><div class="sd-carousel-card"><div class="thumb"><span>imagem do projeto realizado</span></div><div class="body"><h3>Jardins</h3><p>Tempo de Obra: <strong>90 dias</strong></p></div></div></div>
-        <div class="sd-carousel-item"><div class="sd-carousel-card"><div class="thumb"><span>imagem do projeto realizado</span></div><div class="body"><h3>Moema</h3><p>Tempo de Obra: <strong>85 dias</strong></p></div></div></div>
-        <div class="sd-carousel-item"><div class="sd-carousel-card"><div class="thumb"><span>imagem do projeto realizado</span></div><div class="body"><h3>Pinheiros</h3><p>Tempo de Obra: <strong>75 dias</strong></p></div></div></div>
-        <div class="sd-carousel-item"><div class="sd-carousel-card"><div class="thumb"><span>imagem do projeto realizado</span></div><div class="body"><h3>Vila Nova Conceição</h3><p>Tempo de Obra: <strong>90 dias</strong></p></div></div></div>
+        <div class="sd-carousel-item"><div class="sd-carousel-card"><div class="thumb"><img src="{{ url_for('static', filename='images/carrossel1.jpg') }}" alt="Projeto entregue em Jardins" loading="lazy" /></div><div class="body"><h3>Jardins</h3><p>Tempo de Obra: <strong>90 dias</strong></p></div></div></div>
+        <div class="sd-carousel-item"><div class="sd-carousel-card"><div class="thumb"><img src="{{ url_for('static', filename='images/carrossel2.png') }}" alt="Projeto entregue em Moema" loading="lazy" /></div><div class="body"><h3>Moema</h3><p>Tempo de Obra: <strong>85 dias</strong></p></div></div></div>
+        <div class="sd-carousel-item"><div class="sd-carousel-card"><div class="thumb"><img src="{{ url_for('static', filename='images/carrossel3.png') }}" alt="Projeto entregue em Pinheiros" loading="lazy" /></div><div class="body"><h3>Pinheiros</h3><p>Tempo de Obra: <strong>75 dias</strong></p></div></div></div>
+        <div class="sd-carousel-item"><div class="sd-carousel-card"><div class="thumb"><img src="{{ url_for('static', filename='images/carrossel4.png') }}" alt="Projeto entregue em Vila Nova Conceição" loading="lazy" /></div><div class="body"><h3>Vila Nova Conceição</h3><p>Tempo de Obra: <strong>90 dias</strong></p></div></div></div>
       </div>
     </div>
     <p style="text-align:center;"><a class="sd-portfolio-cta" href="https://www.instagram.com/studiodecor" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2" fill="none"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg> Ver mais no Instagram</a></p>
@@ -192,7 +192,9 @@
 <section id="contato" class="sd-section sd-contact">
   <div class="container">
     <div class="sd-contact-grid">
-      <div class="sd-contact-photo">(foto do fabio aqui)</div>
+      <div class="sd-contact-photo">
+        <img src="{{ url_for('static', filename='images/persona.png') }}" alt="Equipe Studio Decor" />
+      </div>
       <div class="sd-contact-form">
         <h2>Agende sua Consultoria Inicial</h2>
         <p class="lead">Preencha abaixo para receber o contato de um de nossos arquitetos.</p>
@@ -235,7 +237,10 @@
     </div>
     <div class="sd-showroom-cta">
       <span class="icon"><svg viewBox="0 0 24 24" width="48" height="48" stroke="currentColor" stroke-width="2" fill="none"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg></span>
-      <h3>📍 Av. Rebouças, 2325 - Jardim Paulistano, SP</h3>
+      <h3>Av. Rebouças, 2325 - Jardim Paulistano, SP</h3>
+      <div class="sd-showroom-map">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3657.0397914291366!2d-46.68721342146176!3d-23.56701432412255!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94ce5777aa2fffff%3A0xb85626a6e5440b50!2sAv%3A%20Rebou%C3%A7as%2C%202325%20-%20Jardim%20Paulistano%2C%20S%C3%A3o%20Paulo%20-%20SP%2C%2005401-300!5e0!3m2!1spt-BR!2sbr!4v1774241418926!5m2!1spt-BR!2sbr" width="400" height="300" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Localização Studio Decor - Av. Rebouças, 2325"></iframe>
+      </div>
       <p class="sub">Estacionamento exclusivo / Manobrista</p>
       <div class="sd-showroom-cta-buttons">
         <a href="#contato" class="primary">AGENDAR VISITA NO SHOWROOM</a>
@@ -260,8 +265,6 @@
       </div>
     </div>
     <div class="sd-footer-bottom">
-      <div class="sd-footer-links"><a href="#">Política de Privacidade</a><a href="#">Termos de Uso</a></div>
-      <div class="sd-footer-social"><a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2" fill="none"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a><a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2" fill="none"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a><a href="#" aria-label="LinkedIn"><svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2" fill="none"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a></div>
       <p class="sd-footer-copy">© 2026 Studio Decor Arquitetura. Todos os direitos reservados.</p>
     </div>
   </div>

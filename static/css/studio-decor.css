@@ -142,8 +142,21 @@ body { margin: 0; font-family: system-ui, -apple-system, sans-serif; background:
 .sd-carousel { display: flex; gap: 1.5rem; overflow-x: auto; scroll-snap-type: x mandatory; padding: .5rem 0; }
 .sd-carousel-item { flex: 0 0 100%; min-width: 0; scroll-snap-align: start; }
 .sd-carousel-card { background: #fff; border-radius: 8px; overflow: hidden; box-shadow: 0 10px 15px -3px rgba(0,0,0,.1); }
-.sd-carousel-card .thumb { height: 20rem; background: #7c7c7c; display: flex; align-items: center; justify-content: center; }
-.sd-carousel-card .thumb span { color: #fff; font-size: .875rem; }
+.sd-carousel-card .thumb {
+  height: 20rem;
+  background: #eae4dc;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.sd-carousel-card .thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+}
 .sd-carousel-card .body { padding: 1.5rem; }
 .sd-carousel-card .body h3 { font-size: 1.25rem; font-weight: 600; color: var(--studio-dark); margin: 0 0 .5rem; }
 .sd-carousel-card .body p { color: var(--studio-gray); margin: 0; }
@@ -224,7 +237,21 @@ body { margin: 0; font-family: system-ui, -apple-system, sans-serif; background:
 /* Contact */
 .sd-contact { background: #f9fafb; }
 .sd-contact-grid { display: grid; gap: 3rem; max-width: 72rem; margin: 0 auto; align-items: stretch; }
-.sd-contact-photo { min-height: 600px; background: #6b6b6b; border-radius: 12px; display: flex; align-items: center; justify-content: center; color: rgba(255,255,255,.6); font-size: 1.25rem; }
+.sd-contact-photo {
+  min-height: 600px;
+  border-radius: 12px;
+  overflow: hidden;
+  background: #eae4dc;
+  align-self: stretch;
+}
+.sd-contact-photo img {
+  width: 100%;
+  height: 100%;
+  min-height: 600px;
+  object-fit: cover;
+  object-position: center top;
+  display: block;
+}
 .sd-contact-form { background: #fff; border-radius: 12px; padding: 2rem; box-shadow: 0 10px 15px -3px rgba(0,0,0,.1); }
 .sd-contact-form h2 { font-size: 1.875rem; font-weight: 700; color: var(--studio-dark); margin-bottom: .5rem; }
 .sd-contact-form .lead { color: var(--studio-gray); margin-bottom: 2rem; }
@@ -253,6 +280,21 @@ body { margin: 0; font-family: system-ui, -apple-system, sans-serif; background:
 .sd-showroom-cta { background: var(--studio-dark); color: #fff; padding: 2.5rem; border-radius: 1rem; max-width: 56rem; margin: 0 auto; text-align: center; }
 .sd-showroom-cta .icon { color: var(--studio-terracotta); margin-bottom: 1rem; }
 .sd-showroom-cta h3 { font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; }
+.sd-showroom-map {
+  width: 100%;
+  max-width: 100%;
+  margin: 0 auto 1rem;
+  border-radius: 8px;
+  overflow: hidden;
+  line-height: 0;
+}
+.sd-showroom-map iframe {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: 300px;
+  border: 0;
+}
 .sd-showroom-cta .sub { color: var(--studio-beige); margin-bottom: 1.5rem; }
 .sd-showroom-cta-buttons { display: flex; flex-wrap: wrap; gap: 1rem; justify-content: center; }
 .sd-showroom-cta a { padding: 1rem 2rem; border-radius: 8px; font-weight: 600; text-decoration: none; display: inline-flex; align-items: center; gap: .5rem; }
@@ -270,12 +312,12 @@ body { margin: 0; font-family: system-ui, -apple-system, sans-serif; background:
 .sd-footer p, .sd-footer a { color: var(--studio-beige); text-decoration: none; }
 .sd-footer a:hover { color: var(--studio-terracotta); }
 .sd-footer h4 { font-size: 1.125rem; font-weight: 600; margin-bottom: 1rem; }
-.sd-footer-bottom { padding-top: 2rem; border-top: 1px solid var(--studio-dark-alt); display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 1rem; }
-.sd-footer-links { display: flex; gap: 1.5rem; font-size: .875rem; }
-.sd-footer-social { display: flex; gap: 1rem; }
-.sd-footer-social a { display: inline-flex; color: var(--studio-beige); }
-.sd-footer-social a:hover { color: var(--studio-terracotta); }
-.sd-footer-copy { font-size: .875rem; color: var(--studio-beige); opacity: .7; }
+.sd-footer-bottom {
+  padding-top: 2rem;
+  border-top: 1px solid var(--studio-dark-alt);
+  text-align: center;
+}
+.sd-footer-copy { font-size: .875rem; color: var(--studio-beige); opacity: .7; margin: 0; }
 
 @media (min-width: 768px) {
   .sd-footer-grid { grid-template-columns: repeat(3, 1fr); }
